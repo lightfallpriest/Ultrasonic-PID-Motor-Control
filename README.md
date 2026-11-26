@@ -177,9 +177,9 @@ docs/project_report.pdf
 
 # **Ayushman Mishra**  
 
-LinkedIn: https://www.linkedin.com/in/infinitepriest
+LinkedIn: https://www.linkedin.com/in/lightfallpriest
 
-GitHub: https://github.com/infinitepriest
+GitHub: https://github.com/lightfallpriest
 
 ## **License**
 This project is licensed under the MIT License.
